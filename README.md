@@ -34,7 +34,7 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Lilita+One&size=45&duration=4000&pause=1000&color=42354D&center=true&vCenter=true&width=600&lines=Cute+%28%E0%B9%91%CB%8A%CD%88+%E0%A5%A2%EA%87%B7+%CB%8B%CD%88+%29%E2%99%A1" />
+  <img src="https://readme-typing-svg.demolab.com?font=Lilita+One&size=45&duration=4000&pause=1000&color=2D203E&center=true&vCenter=true&width=600&lines=Cute+%28%E0%B9%91%CB%8A%CD%88+%E0%A5%A2%EA%87%B7+%CB%8B%CD%88+%29%E2%99%A1" />
 </p>
 
 <table align="center">
@@ -43,14 +43,14 @@
       <a href="https://github.com/rxkx12">
         <img src="https://cdn.phototourl.com/anon/2026-11-30-d39171d2-1560-4750-85b6-e02ed249b006.jpg" width="180">
         <br>
-        <img src="https://readme-typing-svg.demolab.com?font=Monsieur+La+Doulaise&size=45&color=073A66&center=true&vCenter=true&width=220&lines=rxkx12">
+        <img src="https://readme-typing-svg.demolab.com?font=Monsieur+La+Doulaise&size=45&color=728A96&center=true&vCenter=true&width=220&lines=rxkx12">
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/11yesks">
         <img src="https://cdn.phototourl.com/member/2026-11-30-48824e52-754c-47e5-bde9-23e25f9756d9.jpg" width="180">
         <br>
-        <img src="https://readme-typing-svg.demolab.com?font=Monsieur+La+Doulaise&size=45&color=5E474E&center=true&vCenter=true&width=220&lines=11yesks">
+        <img src="https://readme-typing-svg.demolab.com?font=Monsieur+La+Doulaise&size=45&color=9F8D83&center=true&vCenter=true&width=220&lines=11yesks">
       </a>
     </td>
   </tr>
