@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://cdn.phototourl.com/anon/2026-11-29-be96fd5e-066d-4c75-9502-df5bc57d7c71.jpg" width="500">
+  <img src="https://cdn.phototourl.com/anon/2026-11-30-6791a902-c157-4ad5-b1a3-a7d44caa9389.jpg" width="500">
 </p>
 
 
@@ -22,10 +22,10 @@
 <div align="center">
 
 <a href="https://nox.atabook.org" target="_blank">
-  <img src="https://cdn.phototourl.com/anon/2026-11-29-394fedfa-9efd-4b82-868b-1f63a4cd087f.jpg" width="48%" alt="ATABOOK">
+  <img src="https://cdn.phototourl.com/anon/2026-11-30-52263f29-b032-42cf-bef9-70b96ff268df.jpg" width="50%" alt="ATABOOK">
 </a>
 <a href="https://si0wnoxw.straw.page" target="_blank">
-  <img src="https://cdn.phototourl.com/anon/2026-11-29-7baed5c8-336e-4d91-b85b-bc2d42d8f436.jpg" width="48%" alt="STRAW PAGE">
+  <img src="https://cdn.phototourl.com/anon/2026-11-30-3e4b65ce-52ff-412e-850f-a0a32f11a387.jpg" width="47%" alt="STRAW PAGE">
 </a>
 
 </div>
