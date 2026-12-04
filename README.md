@@ -41,7 +41,7 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/rxkx12">
-        <img src="https://cdn.phototourl.com/anon/2026-11-30-d39171d2-1560-4750-85b6-e02ed249b006.jpg" width="180">
+        <img src="https://cdn.phototourl.com/member/2026-12-04-9b4ebadc-dee6-448a-bcc7-56d171bbb93a.jpg" width="180">
         <br>
         <img src="https://readme-typing-svg.demolab.com?font=Monsieur+La+Doulaise&size=45&color=728A96&center=true&vCenter=true&width=220&lines=rxkx12">
       </a>
