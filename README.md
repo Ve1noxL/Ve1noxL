@@ -24,7 +24,7 @@
 <a href="https://nox.atabook.org" target="_blank">
   <img src="https://cdn.phototourl.com/anon/2026-11-30-52263f29-b032-42cf-bef9-70b96ff268df.jpg" width="50%" alt="ATABOOK">
 </a>
-<a href="https://si0wnoxw.straw.page" target="_blank">
+<a href="https://veynoxk.straw.page" target="_blank">
   <img src="https://cdn.phototourl.com/anon/2026-11-30-3e4b65ce-52ff-412e-850f-a0a32f11a387.jpg" width="48%" alt="STRAW PAGE">
 </a>
 
