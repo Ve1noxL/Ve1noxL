@@ -11,7 +11,7 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Lilita+One&size=41&duration=4000&pause=1000&color=A4CBD0&center=true&vCenter=true&width=1000&lines=Moon+and+night+%E0%B8%85%5E%E2%80%A2%EF%BB%8C%E2%80%A2%5E%E0%B8%85%E2%9C%A7" />
+  <img src="https://readme-typing-svg.demolab.com?font=Lilita+One&size=41&duration=4000&pause=1000&color=888EB6&center=true&vCenter=true&width=1000&lines=Moon+and+night+%E0%B8%85%5E%E2%80%A2%EF%BB%8C%E2%80%A2%5E%E0%B8%85%E2%9C%A7" />
 </p>
 
 
@@ -34,7 +34,7 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Lilita+One&size=45&duration=4000&pause=1000&color=2D203E&center=true&vCenter=true&width=600&lines=Cute+%28%E0%B9%91%CB%8A%CD%88+%E0%A5%A2%EA%87%B7+%CB%8B%CD%88+%29%E2%99%A1" />
+  <img src="https://readme-typing-svg.demolab.com?font=Lilita+One&size=45&duration=4000&pause=1000&color=CB98AA&center=true&vCenter=true&width=600&lines=Cute+%28%E0%B9%91%CB%8A%CD%88+%E0%A5%A2%EA%87%B7+%CB%8B%CD%88+%29%E2%99%A1" />
 </p>
 
 <table align="center">
