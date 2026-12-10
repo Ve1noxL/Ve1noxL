@@ -41,14 +41,14 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/rxkx12">
-        <img src="https://cdn.phototourl.com/member/2026-12-04-9b4ebadc-dee6-448a-bcc7-56d171bbb93a.jpg" width="180">
+        <img src="https://cdn.phototourl.com/member/2026-12-10-0c0a768d-03f4-4811-aaa4-422aceea7834.jpg" width="180">
         <br>
-        <img src="https://readme-typing-svg.demolab.com?font=Monsieur+La+Doulaise&size=45&color=728A96&center=true&vCenter=true&width=220&lines=rxkx12">
+        <img src="https://readme-typing-svg.demolab.com?font=Monsieur+La+Doulaise&size=45&color=9E608C&center=true&vCenter=true&width=220&lines=rxkx12">
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/11yesks">
-        <img src="https://cdn.phototourl.com/member/2026-11-30-48824e52-754c-47e5-bde9-23e25f9756d9.jpg" width="180">
+        <img src="https://cdn.phototourl.com/member/2026-12-10-93b6666a-06e5-409e-b3ac-c046c462a7ed.jpg" width="180">
         <br>
         <img src="https://readme-typing-svg.demolab.com?font=Monsieur+La+Doulaise&size=45&color=9F8D83&center=true&vCenter=true&width=220&lines=11yesks">
       </a>
