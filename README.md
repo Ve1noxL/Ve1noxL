@@ -50,7 +50,7 @@
       <a href="https://github.com/11yesks">
         <img src="https://cdn.phototourl.com/member/2026-12-10-93b6666a-06e5-409e-b3ac-c046c462a7ed.jpg" width="180">
         <br>
-        <img src="https://readme-typing-svg.demolab.com?font=Monsieur+La+Doulaise&size=45&color=9F8D83&center=true&vCenter=true&width=220&lines=11yesks">
+        <img src="https://readme-typing-svg.demolab.com?font=Monsieur+La+Doulaise&size=45&color=DDB89C&center=true&vCenter=true&width=220&lines=11yesks">
       </a>
     </td>
   </tr>
